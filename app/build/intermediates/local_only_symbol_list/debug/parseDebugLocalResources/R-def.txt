@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnAdd
+id btnCheck
+id btnDelete
+id btnQuiz
+id btnSave
+id etAnswer
+id etCategory
+id etEnglish
+id etPronunciation
+id etTranslation
+id recyclerView
+id txtEnglish
+id txtPronunciation
+id txtQuestion
+id txtTranslation
+layout activity_add_word
+layout activity_main
+layout activity_quiz
+layout item_word
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Languagelearningapp
+style Theme.Languagelearningapp
+xml backup_rules
+xml data_extraction_rules
